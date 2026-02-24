@@ -132,7 +132,6 @@ export function Hero() {
 
           <MagneticButton
             href={personalInfo.resumeUrl}
-            download
             className="inline-flex items-center gap-2 px-7 py-3 rounded-full border border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:border-teal-500 dark:hover:border-teal-500 hover:text-teal-600 dark:hover:text-teal-400 font-semibold text-sm transition-all"
           >
             <Download size={15} />
