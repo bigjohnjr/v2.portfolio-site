@@ -3,10 +3,11 @@ export const personalInfo = {
   title: "Front End Engineer",
   location: "Austin, TX",
   yearsExperience: "9+",
-  bio: "Front End Engineer with over 9 years of experience building high-performance, responsive web applications. I specialize in turning complex designs into clean, accessible, and blazing-fast experiences, from crafting custom WordPress themes to architecting modern React applications.",
+  bio:
+    "Front End Engineer with over 9 years of experience building high-performance, responsive web applications. I specialize in turning complex designs into clean, accessible, and blazing-fast experiences, from crafting custom WordPress themes to architecting modern React applications.",
   linkedin: "https://www.linkedin.com/in/john-white-developer/",
   github: "https://github.com/bigjohnjr",
-  resumeUrl: "/JohnWhite_Resume.pdf",
+  resumeUrl: "/John_White_Resume.pdf",
 };
 
 export interface ExperienceItem {
@@ -141,4 +142,10 @@ export const navLinks = [
   { label: "Contact", href: "#contact" },
 ];
 
-export const sectionIds = ["about", "experience", "projects", "skills", "contact"];
+export const sectionIds = [
+  "about",
+  "experience",
+  "projects",
+  "skills",
+  "contact",
+];
