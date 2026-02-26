@@ -54,6 +54,8 @@ aws s3 sync out "s3://$BUCKET" \
 echo "Cleaning up orphaned files..."
 aws s3 sync out "s3://$BUCKET" \
   --region "$REGION" \
+  --exclude "_next/static/*" \
+  --exclude "*.html" \
   --size-only \
   --delete
 
