@@ -124,13 +124,13 @@ export function Projects() {
   return (
     <section
       id="projects"
-      className="py-24 px-6 bg-white dark:bg-slate-900 transition-colors"
+      className="py-24 px-6 bg-white dark:bg-slate-900 transition-colors scroll-mt-16"
     >
       <div className="max-w-4xl mx-auto">
         <motion.div
           initial="hidden"
           whileInView="show"
-          viewport={{ once: true, margin: "-80px" }}
+          viewport={{ once: true, amount: 0.1 }}
           variants={{ hidden: {}, show: { transition: { staggerChildren: 0.1 } } }}
         >
           <motion.p

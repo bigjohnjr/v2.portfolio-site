@@ -25,23 +25,23 @@ export const experience: ExperienceItem[] = [
     period: "Oct 2020 – Oct 2025",
     description:
       "Oversaw development of ~20 client websites and built 6 sites from design to completion. Collaborated with Digital Strategy and SEO teams to maximize goal completion, improving GTMetrix page speed scores from C/D to A/B on both desktop and mobile.",
-    tech: ["HTML5", "CSS3", "JavaScript", "WordPress", "SEO", "Performance"],
+    tech: ["React", "JavaScript", "CSS", "AWS", "HTML", "jQuery", "WordPress", "PHP"],
   },
   {
     company: "Prove",
     role: "Front End Developer",
     period: "Sep 2018 – Aug 2020",
     description:
-      "Architected and built sites using Craft CMS and WordPress. Grew and customized Shopify stores with Liquid and Shopify Apps. Mentored junior developers on HTML5, CSS3, Bootstrap 4, and CSS architecture.",
-    tech: ["Craft CMS", "WordPress", "Shopify", "Liquid", "Bootstrap 4"],
+      "Architected and built sites using Craft CMS and WordPress. Grew and customized Shopify stores with Liquid and Shopify Apps. Mentored junior developers on HTML, CSS, Bootstrap 4, and CSS architecture.",
+    tech: ["React", "GraphQL", "AWS", "JavaScript", "HTML", "CSS", "Git", "MAMP", "Craft CMS", "Shopify", "MySQL", "SASS", "Express.js"],
   },
   {
     company: "GrowthMed, Inc.",
     role: "Front End Developer",
     period: "Jul 2018 – Sep 2018",
     description:
-      "Built responsive WordPress sites using Bootstrap 3, CSS3, HTML5, and jQuery. Formatted page layouts for improved SEO rankings.",
-    tech: ["WordPress", "Bootstrap 3", "jQuery", "HTML5", "CSS3"],
+      "Built responsive WordPress sites using Bootstrap 3, CSS, HTML, and jQuery. Formatted page layouts for improved SEO rankings.",
+    tech: ["WordPress", "Bootstrap 3", "jQuery", "HTML", "CSS"],
   },
   {
     company: "Firmitive Consulting",
@@ -49,7 +49,7 @@ export const experience: ExperienceItem[] = [
     period: "Dec 2017 – Jul 2018",
     description:
       "Built reusable React components connected to the Redux store. Integrated React-Bootstrap for responsive layouts and event handling.",
-    tech: ["React", "Redux", "React-Bootstrap", "JavaScript"],
+    tech: ["React", "Redux", "JavaScript", "Front-end Development", "CSS", "Node.js", "Git", "Bootstrap"],
   },
   {
     company: "Centerfield Corporation",
@@ -57,7 +57,7 @@ export const experience: ExperienceItem[] = [
     period: "Aug 2016 – Jan 2018",
     description:
       "Built custom WordPress themes for diverse clients. Used SASS and Grunt.js to compile SCSS and minify assets. Implemented Critical CSS and image lazy loading for significantly faster load speeds.",
-    tech: ["WordPress", "SASS", "Grunt.js", "Critical CSS", "jQuery"],
+    tech: ["HTML", "CSS", "jQuery", "JavaScript", "Git", "PHP", "SASS", "WordPress", "GitHub"],
   },
 ];
 
@@ -77,7 +77,7 @@ export const projects: ProjectItem[] = [
       "Full-featured e-commerce clone with product listings, shopping cart, and checkout flow built in React with Firebase backend.",
     url: "https://ecommerce-app-1121b.web.app/",
     category: "Personal",
-    tech: ["React", "Firebase", "Context API", "CSS3"],
+    tech: ["React", "Firebase", "Context API", "CSS"],
     accent: "#f59e0b",
   },
   {
@@ -86,7 +86,7 @@ export const projects: ProjectItem[] = [
       "Interactive Pokédex fetching live data from the PokéAPI with search, filtering, and detailed Pokémon stat views.",
     url: "https://velvety-fairy-1ac304.netlify.app/",
     category: "Personal",
-    tech: ["React", "PokéAPI", "Hooks", "CSS3"],
+    tech: ["React", "PokéAPI", "Hooks", "CSS"],
     accent: "#ef4444",
   },
   {
@@ -95,7 +95,7 @@ export const projects: ProjectItem[] = [
       "Premium winery website with immersive storytelling, WooCommerce integration, and top-tier GTMetrix performance scores.",
     url: "https://daouvineyards.com/",
     category: "Client",
-    tech: ["WordPress", "WooCommerce", "CSS3", "JavaScript"],
+    tech: ["WordPress", "WooCommerce", "CSS", "JavaScript"],
     accent: "#dc2626",
   },
   {
@@ -104,7 +104,7 @@ export const projects: ProjectItem[] = [
       "Professional medical practice site with clean UX, appointment request flow, and strong on-page SEO.",
     url: "https://awolin.com/",
     category: "Client",
-    tech: ["WordPress", "HTML5", "CSS3", "PHP"],
+    tech: ["WordPress", "HTML", "CSS", "PHP"],
     accent: "#0ea5e9",
   },
   {
@@ -113,13 +113,22 @@ export const projects: ProjectItem[] = [
       "Shopify-powered footwear e-commerce store with custom Liquid templates and optimized product page performance.",
     url: "https://mobsdesign.com/",
     category: "Client",
-    tech: ["Shopify", "Liquid", "CSS3", "JavaScript"],
+    tech: ["Shopify", "Liquid", "CSS", "JavaScript"],
     accent: "#10b981",
+  },
+  {
+    name: "Kyle Bunting",
+    description:
+      "High-end custom cowhide rug e-commerce site with WooCommerce, ACF Pro custom fields, and AI-assisted content workflows.",
+    url: "https://kylebunting.com/",
+    category: "Client",
+    tech: ["WordPress", "WooCommerce", "ACF Pro", "JavaScript", "PHP", "AI"],
+    accent: "#8b5cf6",
   },
 ];
 
 export const skills: Record<string, string[]> = {
-  "Core Languages": ["JavaScript (ES6+)", "TypeScript", "HTML5", "CSS3", "PHP"],
+  "Core Languages": ["JavaScript (ES6+)", "TypeScript", "HTML", "CSS", "PHP"],
   "Frameworks & Libraries": ["React", "Next.js", "Redux", "jQuery"],
   Styling: ["Tailwind CSS", "SASS/SCSS", "CSS Animations", "Bootstrap"],
   "CMS & E-commerce": ["WordPress", "Shopify", "Craft CMS", "WooCommerce"],

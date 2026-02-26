@@ -75,7 +75,7 @@ export function Hero() {
   return (
     <section
       id="hero"
-      className="animated-bg relative min-h-screen flex flex-col items-center justify-center px-6 pt-14 lg:pt-0 overflow-hidden"
+      className="animated-bg relative min-h-screen flex flex-col items-center justify-center px-6 pt-14 lg:pt-16 overflow-hidden"
     >
       {/* Ambient glow orbs */}
       <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-teal-500/5 rounded-full blur-3xl pointer-events-none" />

@@ -18,13 +18,13 @@ export function About() {
   return (
     <section
       id="about"
-      className="py-24 px-6 bg-white dark:bg-slate-900 transition-colors"
+      className="py-24 px-6 bg-white dark:bg-slate-900 transition-colors scroll-mt-16"
     >
       <div className="max-w-4xl mx-auto">
         <motion.div
           initial="hidden"
           whileInView="show"
-          viewport={{ once: true, margin: "-80px" }}
+          viewport={{ once: true, amount: 0.1 }}
           variants={{
             hidden: {},
             show: { transition: { staggerChildren: 0.12 } },
@@ -83,7 +83,7 @@ export function About() {
               </div>
 
               <div className="pt-2 flex flex-wrap gap-2">
-                {["HTML5", "CSS3", "React", "TypeScript", "WordPress"].map(
+                {["HTML", "CSS", "React", "TypeScript", "WordPress"].map(
                   (skill) => (
                     <span
                       key={skill}

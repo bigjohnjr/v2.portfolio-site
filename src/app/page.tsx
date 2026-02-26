@@ -1,4 +1,4 @@
-import { Sidebar } from "@/components/Sidebar";
+import { Header } from "@/components/Header";
 import { MobileNav } from "@/components/MobileNav";
 import { SectionDots } from "@/components/SectionDots";
 import { Hero } from "@/components/Hero";
@@ -10,15 +10,15 @@ import { Footer } from "@/components/Footer";
 
 export default function Home() {
   return (
-    <div className="flex min-h-screen bg-slate-50 text-slate-900 dark:bg-slate-900 dark:text-slate-100 transition-colors duration-300">
-      {/* Desktop Sidebar */}
-      <Sidebar />
+    <div className="min-h-screen bg-slate-50 text-slate-900 dark:bg-slate-900 dark:text-slate-100 transition-colors duration-300">
+      {/* Desktop Header */}
+      <Header />
 
       {/* Mobile Nav */}
       <MobileNav />
 
       {/* Main scrollable content */}
-      <main className="flex-1 lg:ml-[280px]">
+      <main>
         <Hero />
         <About />
         <Experience />

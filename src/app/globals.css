@@ -80,7 +80,21 @@ html {
   }
 }
 
+/* Light mode hero background */
 .animated-bg {
+  background: linear-gradient(
+    135deg,
+    #f8fafc 0%,
+    #f0fdfa 25%,
+    #f8fafc 50%,
+    #f0fdfa 100%
+  );
+  background-size: 400% 400%;
+  animation: bg-shift 12s ease infinite;
+}
+
+/* Dark mode hero background */
+.dark .animated-bg {
   background: linear-gradient(
     135deg,
     #0f172a 0%,
