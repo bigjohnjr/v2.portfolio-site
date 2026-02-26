@@ -25,15 +25,38 @@ export const experience: ExperienceItem[] = [
     period: "Oct 2020 – Oct 2025",
     description:
       "Oversaw development of ~20 client websites and built 6 sites from design to completion. Collaborated with Digital Strategy and SEO teams to maximize goal completion, improving GTMetrix page speed scores from C/D to A/B on both desktop and mobile.",
-    tech: ["React", "JavaScript", "CSS", "AWS", "HTML", "jQuery", "WordPress", "PHP"],
+    tech: [
+      "React",
+      "JavaScript",
+      "CSS",
+      "AWS",
+      "HTML",
+      "jQuery",
+      "WordPress",
+      "PHP",
+    ],
   },
   {
     company: "Prove",
-    role: "Front End Developer",
+    role: "Senior Front End Developer",
     period: "Sep 2018 – Aug 2020",
     description:
       "Architected and built sites using Craft CMS and WordPress. Grew and customized Shopify stores with Liquid and Shopify Apps. Mentored junior developers on HTML, CSS, Bootstrap 4, and CSS architecture.",
-    tech: ["React", "GraphQL", "AWS", "JavaScript", "HTML", "CSS", "Git", "MAMP", "Craft CMS", "Shopify", "MySQL", "SASS", "Express.js"],
+    tech: [
+      "React",
+      "GraphQL",
+      "AWS",
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "Git",
+      "MAMP",
+      "Craft CMS",
+      "Shopify",
+      "MySQL",
+      "SASS",
+      "Express.js",
+    ],
   },
   {
     company: "GrowthMed, Inc.",
@@ -49,7 +72,16 @@ export const experience: ExperienceItem[] = [
     period: "Dec 2017 – Jul 2018",
     description:
       "Built reusable React components connected to the Redux store. Integrated React-Bootstrap for responsive layouts and event handling.",
-    tech: ["React", "Redux", "JavaScript", "Front-end Development", "CSS", "Node.js", "Git", "Bootstrap"],
+    tech: [
+      "React",
+      "Redux",
+      "JavaScript",
+      "Front-end Development",
+      "CSS",
+      "Node.js",
+      "Git",
+      "Bootstrap",
+    ],
   },
   {
     company: "Centerfield Corporation",
@@ -57,7 +89,17 @@ export const experience: ExperienceItem[] = [
     period: "Aug 2016 – Jan 2018",
     description:
       "Built custom WordPress themes for diverse clients. Used SASS and Grunt.js to compile SCSS and minify assets. Implemented Critical CSS and image lazy loading for significantly faster load speeds.",
-    tech: ["HTML", "CSS", "jQuery", "JavaScript", "Git", "PHP", "SASS", "WordPress", "GitHub"],
+    tech: [
+      "HTML",
+      "CSS",
+      "jQuery",
+      "JavaScript",
+      "Git",
+      "PHP",
+      "SASS",
+      "WordPress",
+      "GitHub",
+    ],
   },
 ];
 
