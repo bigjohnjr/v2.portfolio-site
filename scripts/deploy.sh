@@ -39,16 +39,28 @@ aws s3 cp out/ "s3://$BUCKET/" \
   --cache-control "no-cache, no-store, must-revalidate" \
   --content-type "text/html"
 
-# 3. Upload everything else (images, fonts, PDFs, etc.) with a 1-day cache
+# 3. Force-upload PDFs with no-cache — ALWAYS upload, never skip
+#    Same reason as HTML: same filename + different content = sync would skip it.
+echo "Uploading PDFs..."
+aws s3 cp out/ "s3://$BUCKET/" \
+  --region "$REGION" \
+  --recursive \
+  --exclude "*" \
+  --include "*.pdf" \
+  --cache-control "no-cache, no-store, must-revalidate" \
+  --content-type "application/pdf"
+
+# 4. Upload everything else (images, fonts, etc.) with a 1-day cache
 echo "Uploading other assets..."
 aws s3 sync out "s3://$BUCKET" \
   --region "$REGION" \
   --exclude "_next/static/*" \
   --exclude "*.html" \
+  --exclude "*.pdf" \
   --cache-control "public, max-age=86400" \
   --delete
 
-# 4. Clean up orphaned files from S3 that no longer exist locally.
+# 5. Clean up orphaned files from S3 that no longer exist locally.
 #    Run a full sync with --delete (dry-run-safe) to catch anything leftover.
 #    The --size-only flag prevents re-uploading files just because of timestamp diffs.
 echo "Cleaning up orphaned files..."
@@ -56,10 +68,11 @@ aws s3 sync out "s3://$BUCKET" \
   --region "$REGION" \
   --exclude "_next/static/*" \
   --exclude "*.html" \
+  --exclude "*.pdf" \
   --size-only \
   --delete
 
-# 5. Invalidate CloudFront cache (if a distribution ID is configured)
+# 6. Invalidate CloudFront cache (if a distribution ID is configured)
 if [ -n "$DISTRIBUTION_ID" ]; then
   echo "Invalidating CloudFront cache..."
   aws cloudfront create-invalidation \
