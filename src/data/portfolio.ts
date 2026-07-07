@@ -4,7 +4,7 @@ export const personalInfo = {
   location: "Austin, TX",
   yearsExperience: "9+",
   bio:
-    "Front End Engineer with over 9 years of experience building high-performance, responsive web applications. I specialize in turning complex designs into clean, accessible, and blazing-fast experiences, from crafting custom WordPress themes to architecting modern React applications.",
+    "Front End Engineer with over 9 years of experience building high-performance, responsive web applications. I specialize in turning complex designs into clean, accessible, and blazing-fast experiences, from crafting custom WordPress themes to building Webflow websites to architecting modern React applications.",
   linkedin: "https://www.linkedin.com/in/john-white-developer/",
   github: "https://github.com/bigjohnjr",
   resumeUrl: "/John_White_Resume.pdf",
@@ -22,7 +22,7 @@ export const experience: ExperienceItem[] = [
   {
     company: "Intellibright",
     role: "Lead Front End Developer",
-    period: "Oct 2020 – Oct 2025",
+    period: "Oct 2020 – Present",
     description:
       "Oversaw development of ~20 client websites and built 6 sites from design to completion. Collaborated with Digital Strategy and SEO teams to maximize goal completion, improving GTMetrix page speed scores from C/D to A/B on both desktop and mobile.",
     tech: [
@@ -33,6 +33,7 @@ export const experience: ExperienceItem[] = [
       "HTML",
       "jQuery",
       "WordPress",
+      "Webflow",
       "PHP",
     ],
   },
@@ -114,6 +115,15 @@ export interface ProjectItem {
 
 export const projects: ProjectItem[] = [
   {
+    name: "Proximity Learning",
+    description:
+      "Educational platform website built with Webflow, featuring clean design and responsive layouts.",
+    url: "https://www.proxlearn.com/",
+    category: "Client",
+    tech: ["Webflow", "HTML", "CSS", "JavaScript"],
+    accent: "#6366f1",
+  },
+  {
     name: "Amazon Clone",
     description:
       "Full-featured e-commerce clone with product listings, shopping cart, and checkout flow built in React with Firebase backend.",
@@ -134,10 +144,10 @@ export const projects: ProjectItem[] = [
   {
     name: "DAOU Vineyards",
     description:
-      "Premium winery website with immersive storytelling, WooCommerce integration, and top-tier GTMetrix performance scores.",
+      "Premium winery website with immersive storytelling, Gatsby.js frontend, and top-tier GTMetrix performance scores.",
     url: "https://daouvineyards.com/",
     category: "Client",
-    tech: ["WordPress", "WooCommerce", "CSS", "JavaScript"],
+    tech: ["Gatsby.js", "GraphQL", "Craft CMS", "CSS", "JavaScript"],
     accent: "#dc2626",
   },
   {
@@ -148,6 +158,15 @@ export const projects: ProjectItem[] = [
     category: "Client",
     tech: ["WordPress", "HTML", "CSS", "PHP"],
     accent: "#0ea5e9",
+  },
+  {
+    name: "Fluence LED",
+    description:
+      "Horticultural LED lighting company website with custom WordPress theme, ACF Pro content management, and optimized performance.",
+    url: "https://fluence-led.com/",
+    category: "Client",
+    tech: ["WordPress", "HTML", "CSS", "JavaScript", "ACF Pro"],
+    accent: "#22c55e",
   },
   {
     name: "MOBS Shoes",
@@ -173,7 +192,7 @@ export const skills: Record<string, string[]> = {
   "Core Languages": ["JavaScript (ES6+)", "TypeScript", "HTML", "CSS", "PHP"],
   "Frameworks & Libraries": ["React", "Next.js", "Redux", "jQuery"],
   Styling: ["Tailwind CSS", "SASS/SCSS", "CSS Animations", "Bootstrap"],
-  "CMS & E-commerce": ["WordPress", "Shopify", "Craft CMS", "WooCommerce"],
+  "CMS & E-commerce": ["WordPress", "Webflow", "Shopify", "Craft CMS", "WooCommerce"],
   "Tooling & Build": ["Git", "Webpack", "Grunt.js", "npm"],
   "Performance & Quality": [
     "Web Vitals",

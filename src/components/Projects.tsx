@@ -146,19 +146,6 @@ export function Projects() {
             Things I&apos;ve built
           </motion.h2>
 
-          {/* Personal Projects */}
-          <motion.h3
-            variants={fadeUp}
-            className="text-xs font-semibold uppercase tracking-widest text-slate-400 dark:text-slate-500 mb-4"
-          >
-            Personal
-          </motion.h3>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mb-10">
-            {personal.map((project) => (
-              <ProjectCard key={project.name} project={project} />
-            ))}
-          </div>
-
           {/* Client Work */}
           <motion.h3
             variants={fadeUp}
@@ -166,8 +153,21 @@ export function Projects() {
           >
             Client Work
           </motion.h3>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mb-10">
             {client.map((project) => (
+              <ProjectCard key={project.name} project={project} />
+            ))}
+          </div>
+
+          {/* Personal Projects */}
+          <motion.h3
+            variants={fadeUp}
+            className="text-xs font-semibold uppercase tracking-widest text-slate-400 dark:text-slate-500 mb-4"
+          >
+            Personal
+          </motion.h3>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            {personal.map((project) => (
               <ProjectCard key={project.name} project={project} />
             ))}
           </div>

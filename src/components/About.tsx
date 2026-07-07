@@ -83,7 +83,7 @@ export function About() {
               </div>
 
               <div className="pt-2 flex flex-wrap gap-2">
-                {["HTML", "CSS", "React", "TypeScript", "WordPress"].map(
+                {["HTML", "CSS", "React", "TypeScript", "WordPress", "Webflow"].map(
                   (skill) => (
                     <span
                       key={skill}
